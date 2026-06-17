@@ -25,7 +25,7 @@ class AppTheme {
         headlineMedium: GoogleFonts.sora(fontSize: 20, fontWeight: FontWeight.w600, color: AppColors.onSurface),
         bodyLarge: GoogleFonts.inter(fontSize: 16, fontWeight: FontWeight.normal, color: AppColors.onSurface),
         bodyMedium: GoogleFonts.inter(fontSize: 14, fontWeight: FontWeight.normal, color: AppColors.onSurfaceVariant),
-        labelSmall: GoogleFonts.jetbrainsMono(fontSize: 13, fontWeight: FontWeight.normal, color: AppColors.outline),
+        labelSmall: GoogleFonts.robotoMono(fontSize: 13, fontWeight: FontWeight.normal, color: AppColors.outline),
       ),
       inputDecorationTheme: InputDecorationTheme(
         filled: true,

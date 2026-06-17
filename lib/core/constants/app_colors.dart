@@ -15,4 +15,5 @@ class AppColors {
   static const Color outlineVariant = Color(0xFF434655);
   static const Color onSurface = Color(0xFFE1E2ED);
   static const Color onSurfaceVariant = Color(0xFFC3C6D7);
+  static const Color primaryContainer = Color(0xFF2563EB);
 }
