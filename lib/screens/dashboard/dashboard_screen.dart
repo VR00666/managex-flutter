@@ -163,6 +163,8 @@ class _TaskCard extends StatelessWidget {
         return AppColors.warning;
       case TaskPriority.low:
         return AppColors.success;
+      default:
+        return AppColors.outline;
     }
   }
 

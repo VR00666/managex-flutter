@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
-import 'core/theme/app_theme.dart';
-import 'core/routes/app_routes.dart';
-import 'providers/task_provider.dart';
-import 'providers/theme_provider.dart';
+import 'package:managex/core/theme/app_theme.dart';
+import 'package:managex/core/routes/app_routes.dart';
+import 'package:managex/providers/task_provider.dart';
+import 'package:managex/providers/theme_provider.dart';
 
 void main() {
   runApp(
